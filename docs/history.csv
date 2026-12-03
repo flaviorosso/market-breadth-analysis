@@ -155,3 +155,15 @@ Data,Mercado,% acima MA17,% RSI>65,% RSI<35,Sinal
 2026-12-01,"Países (ETFs MSCI, em USD)",38.1,7.14,0.0,Neutro
 2026-12-02,"Cripto (top 23, dias úteis)",4.55,0.0,77.27,Pânico: possível fundo
 2026-12-02,GLOBAL (ponderado),56.14,,,
+2026-12-02,S&P 500 (EUA),65.67,7.19,1.2,Neutro
+2026-12-01,Euro Stoxx 50,48.0,6.0,2.0,Neutro
+2026-12-01,DAX (Alemanha),52.5,7.5,2.5,Neutro
+2026-12-01,FTSE 100 (Reino Unido),60.0,5.0,2.0,Neutro
+2026-12-03,Japão (top 40),77.5,7.5,0.0,Neutro
+2026-12-03,Nifty 50 (Índia),44.74,12.5,2.08,Neutro
+2026-12-03,Hang Seng (Hong Kong),23.38,2.6,15.58,Neutro
+2026-12-03,"China A (CSI 300, amostra)",38.1,0.0,7.14,Neutro
+2026-12-01,Ibovespa (Brasil),73.56,3.45,3.45,Neutro
+2026-12-02,"Países (ETFs MSCI, em USD)",52.38,4.76,2.38,Neutro
+2026-12-03,"Cripto (top 23, dias úteis)",0.0,0.0,90.91,Pânico: possível fundo
+2026-12-03,GLOBAL (ponderado),62.94,,,
