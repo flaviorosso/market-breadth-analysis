@@ -1,12 +1,12 @@
 Mercado,Data,Índice,% acima MA17,Faixa normal (p5–p95),% RSI>65,% RSI<35,Sinal,Ativos
 S&P 500 (EUA),2026-12-14,6984.58,21.87,14–86%,2.39,18.49,Neutro,503
-Euro Stoxx 50,2026-12-11,6075.15,34.0,14–90%,6.0,2.0,Neutro,50
-DAX (Alemanha),2026-12-11,25358.32,35.0,15–90%,2.5,5.0,Neutro,40
-FTSE 100 (Reino Unido),2026-12-11,10757.7,58.0,15–86%,8.0,5.0,Neutro,100
-Japão (top 40),2026-12-15,58265.22,42.5,15–92%,0.0,7.5,Neutro,40
-Nifty 50 (Índia),2026-12-15,25893.2,58.97,15–90%,12.5,2.08,Neutro,48
-Hang Seng (Hong Kong),2026-12-15,22129.54,46.75,12–91%,5.19,12.99,Neutro,78
-"China A (CSI 300, amostra)",2026-12-15,3996.87,33.33,17–86%,4.76,0.0,Neutro,42
-Ibovespa (Brasil),2026-12-11,163550.0,10.34,13–90%,0.0,16.09,Pânico: possível fundo,96
+Euro Stoxx 50,2026-12-14,6075.15,44.0,14–90%,6.0,4.0,Neutro,50
+DAX (Alemanha),2026-12-14,25358.32,47.5,15–90%,2.5,2.5,Neutro,40
+FTSE 100 (Reino Unido),2026-12-14,10757.7,50.0,15–86%,13.0,6.0,Neutro,100
+Japão (top 40),2026-12-16,57972.07,22.5,15–92%,0.0,7.5,Neutro,40
+Nifty 50 (Índia),2026-12-16,25756.2,47.37,15–90%,14.58,4.17,Neutro,48
+Hang Seng (Hong Kong),2026-12-16,21955.99,38.96,12–91%,2.6,15.58,Neutro,78
+"China A (CSI 300, amostra)",2026-12-16,3998.2,33.33,17–86%,0.0,4.76,Neutro,42
+Ibovespa (Brasil),2026-12-14,163550.0,9.2,13–90%,0.0,19.54,Pânico: possível fundo,96
 "Países (ETFs MSCI, em USD)",2026-12-14,144.99,14.29,5–95%,4.76,21.43,Neutro,43
-"Cripto (top 23, dias úteis)",2026-12-15,44146.46,0.0,0–100%,0.0,86.36,Pânico: possível fundo,23
+"Cripto (top 23, dias úteis)",2026-12-16,44381.99,4.55,0–100%,0.0,86.36,Pânico: possível fundo,23
