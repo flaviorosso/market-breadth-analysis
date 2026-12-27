@@ -1,5 +1,5 @@
 Mercado,Data,Índice,% acima MA17,Faixa normal (p5–p95),% RSI>65,% RSI<35,Sinal,Ativos
-S&P 500 (EUA),2026-12-24,7430.93,70.72,14–86%,10.56,1.2,Neutro,503
+S&P 500 (EUA),2026-12-24,7430.93,70.58,14–86%,10.54,1.19,Neutro,503
 Euro Stoxx 50,2026-12-24,6257.19,62.96,14–90%,11.11,3.7,Neutro,50
 DAX (Alemanha),2026-12-23,26305.62,75.0,15–90%,17.5,0.0,Neutro,40
 FTSE 100 (Reino Unido),2026-12-24,10938.0,77.78,15–87%,18.0,5.0,Neutro,100
@@ -9,4 +9,4 @@ Hang Seng (Hong Kong),2026-12-24,22697.41,63.64,12–91%,7.79,2.6,Neutro,78
 "China A (CSI 300, amostra)",2026-12-25,3902.84,57.14,17–86%,4.76,7.14,Neutro,42
 Ibovespa (Brasil),2026-12-23,166987.0,34.48,12–90%,0.0,6.9,Neutro,96
 "Países (ETFs MSCI, em USD)",2026-12-24,151.95,80.95,5–95%,4.76,2.38,Neutro,43
-"Cripto (top 23, dias úteis)",2026-12-24,49187.5,86.36,0–100%,0.0,4.55,Neutro,23
+"Cripto (top 23, dias úteis)",2026-12-25,49856.13,90.91,0–100%,0.0,4.55,Euforia: possível topo,23
