@@ -343,15 +343,21 @@ Data,Mercado,% acima MA17,% RSI>65,% RSI<35,Sinal
 2026-12-23,Euro Stoxx 50,72.0,12.0,4.0,Neutro
 2026-12-23,FTSE 100 (Reino Unido),70.71,13.13,5.05,Neutro
 2026-12-24,"Cripto (top 23, dias úteis)",86.36,0.0,4.55,Neutro
-2026-12-24,S&P 500 (EUA),70.58,10.54,1.19,Neutro
-2026-12-24,Euro Stoxx 50,62.96,11.11,3.7,Neutro
-2026-12-23,DAX (Alemanha),75.0,17.5,0.0,Neutro
-2026-12-24,FTSE 100 (Reino Unido),77.78,18.0,5.0,Neutro
 2026-12-25,Japão (top 40),60.0,10.0,0.0,Neutro
 2026-12-24,Nifty 50 (Índia),22.92,2.08,8.33,Neutro
 2026-12-24,Hang Seng (Hong Kong),63.64,7.79,2.6,Neutro
 2026-12-25,"China A (CSI 300, amostra)",57.14,4.76,7.14,Neutro
-2026-12-23,Ibovespa (Brasil),34.48,0.0,6.9,Neutro
-2026-12-24,"Países (ETFs MSCI, em USD)",80.95,4.76,2.38,Neutro
 2026-12-25,"Cripto (top 23, dias úteis)",90.91,0.0,4.55,Euforia: possível topo
 2026-12-25,GLOBAL (ponderado),68.1,,,
+2026-12-24,S&P 500 (EUA),70.58,10.54,1.19,Neutro
+2026-12-24,Euro Stoxx 50,62.96,11.11,3.7,Neutro
+2026-12-23,DAX (Alemanha),75.0,17.5,0.0,Neutro
+2026-12-24,FTSE 100 (Reino Unido),77.78,18.0,5.0,Neutro
+2026-12-28,Japão (top 40),70.0,7.5,0.0,Neutro
+2026-12-28,Nifty 50 (Índia),22.92,2.08,6.25,Neutro
+2026-12-28,Hang Seng (Hong Kong),66.23,3.9,2.6,Neutro
+2026-12-28,"China A (CSI 300, amostra)",52.38,7.14,7.14,Neutro
+2026-12-23,Ibovespa (Brasil),34.48,0.0,6.9,Neutro
+2026-12-24,"Países (ETFs MSCI, em USD)",80.95,4.76,2.38,Neutro
+2026-12-28,"Cripto (top 23, dias úteis)",59.09,0.0,13.64,Neutro
+2026-12-28,GLOBAL (ponderado),68.64,,,
