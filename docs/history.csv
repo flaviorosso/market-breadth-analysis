@@ -383,11 +383,20 @@ Data,Mercado,% acima MA17,% RSI>65,% RSI<35,Sinal
 2026-12-29,Euro Stoxx 50,59.26,12.0,4.0,Neutro
 2026-12-29,DAX (Alemanha),82.5,20.0,2.5,Neutro
 2026-12-29,FTSE 100 (Reino Unido),75.76,20.0,4.0,Neutro
-2026-12-30,Japão (top 40),80.0,22.5,0.0,Neutro
 2026-12-31,Nifty 50 (Índia),13.16,0.0,4.17,Pânico: possível fundo
-2026-12-31,Hang Seng (Hong Kong),74.03,18.18,3.9,Neutro
-2026-12-31,"China A (CSI 300, amostra)",78.57,21.43,0.0,Neutro
 2026-12-29,Ibovespa (Brasil),52.87,0.0,5.75,Neutro
 2026-12-30,"Países (ETFs MSCI, em USD)",66.67,4.76,4.76,Neutro
 2026-12-31,"Cripto (top 23, dias úteis)",86.36,0.0,0.0,Neutro
 2026-12-31,GLOBAL (ponderado),61.51,,,
+2026-12-31,S&P 500 (EUA),44.82,2.59,4.78,Neutro
+2026-12-30,Euro Stoxx 50,62.96,12.0,4.0,Neutro
+2026-12-30,DAX (Alemanha),85.0,20.0,2.5,Neutro
+2026-12-30,FTSE 100 (Reino Unido),75.76,18.0,5.0,Neutro
+2026-12-30,Japão (top 40),80.0,22.5,0.0,Neutro
+2027-01-01,Nifty 50 (Índia),30.56,4.17,8.33,Neutro
+2026-12-31,Hang Seng (Hong Kong),71.43,12.99,3.9,Neutro
+2026-12-31,"China A (CSI 300, amostra)",78.57,21.43,0.0,Neutro
+2026-12-30,Ibovespa (Brasil),57.47,1.15,6.9,Neutro
+2026-12-31,"Países (ETFs MSCI, em USD)",52.38,2.38,2.38,Neutro
+2027-01-01,"Cripto (top 23, dias úteis)",50.0,0.0,4.55,Neutro
+2027-01-01,GLOBAL (ponderado),50.98,,,
